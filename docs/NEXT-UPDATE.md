@@ -1,116 +1,61 @@
 # OYL — Next Update Plan
 
 **Update:** 01  
-**Title:** MVP Baseline Audit and Critical Reliability Pass  
-**Status:** Ready to execute after plan approval  
-**Parent documents:** [PRD](./PRD.md) · [MVP](./MVP.md) · [Roadmap](./ROADMAP.md)
+**Title:** Data Safety and MVP Reliability  
+**Status:** Audit findings confirmed; implementation requires local build/test verification  
+**Parent documents:** [PRD](./PRD.md) · [MVP](./MVP.md) · [Roadmap](./ROADMAP.md) · [Product Strategy](./PRODUCT-STRATEGY.md)  
+**Audit:** [Repository Audit](./AUDIT-2026-12-27.md)
 
-## 1. Objective
+## Objective
 
-Prepare the current repository for MVP development by verifying what already works and fixing only the highest-priority reliability problems found during the audit.
+Fix the highest-risk reliability problems in the existing OYL application before expanding features. This is a focused safety update, not a rebuild or visual redesign.
 
-This is a controlled engineering update, not a redesign and not a full feature build.
+## Confirmed findings
 
-## 2. Why this is next
+1. **IndexedDB load failure can look like a first-time user.** `loadSnapshotFromIndexedDB` catches every error and returns a new empty snapshot. The application then marks loading complete and its persistence effect can save that empty snapshot. This creates a data-loss risk if a returning user's database cannot be read temporarily.
+2. **Persistence failures are hidden.** The context catches IndexedDB save errors without surfacing a storage status. The UI can appear usable while changes are not safely persisted.
+3. **Backup import validation is too shallow.** Import currently checks only that the parsed value has an `attributes` array, then shallow-merges it with defaults. It does not validate the complete snapshot shape, field types, supported schema version, or cross-record consistency before saving.
+4. **XP helper return value needs review.** `awardXp` assigns its return flag inside a React state updater and returns it immediately. React may execute the updater later, so callers may receive a stale result. Inspect all call sites before changing its contract.
+5. **First-run experience needs verification.** The current application shell starts at the dashboard; the approved lightweight welcome/profile/life-area onboarding flow is not yet confirmed in the implementation.
 
-The repository already has a React + TypeScript + Vite application and contains:
-- A multi-view application shell.
-- Shared Evolve context.
-- IndexedDB snapshot persistence.
-- Domain types for habits, goals, missions, learning, and other modules.
-- A progression engine with XP, levels, ranks, streaks, and achievement helpers.
-- Existing views for dashboard, habits, goals, missions, learning, profile, and analytics.
+## Part A — Reproduce and baseline
 
-However, the existence of these files does not prove every behavior is complete or reliable. The next update must inspect and test actual flows before adding more modules.
+- Run `npm ci`, `npm run build`, and `npm run lint` in a real project environment.
+- Inspect all callers of `awardXp`.
+- Verify current fresh-install, returning-user, offline, reload, and storage-failure behavior.
+- Verify duplicate XP protection for habit and mission events.
+- Test export/import with valid, malformed, incomplete, unsupported-version, and oversized JSON.
+- Record actual results; do not claim tests passed unless they ran.
 
-## 3. Scope
+## Part B — Safe fixes
 
-### Part A — Audit and baseline
-Inspect:
-- src/App.tsx
-- src/context/EvolveContext.tsx
-- src/db/indexedDb.ts
-- src/engine/progression.ts
-- src/types/evolve.ts
-- Current Habits, Goals, Missions, Dashboard, and Profile views.
+1. Distinguish a genuinely empty first install from an IndexedDB read/open failure.
+2. Never persist a fallback empty snapshot after a storage read error.
+3. Surface storage failures and keep the user's current in-memory state intact.
+4. Add complete runtime backup validation and supported-version checks before any write.
+5. Make import atomic: invalid data must leave current data untouched.
+6. Fix `awardXp` result semantics based on verified call sites.
+7. Add focused regression tests for each corrected behavior.
 
-Then:
-- Run existing build and lint commands.
-- Record which MVP requirements are working, partial, placeholder, broken, or absent.
-- Trace the real data path for habit completion, quest completion, XP awards, IndexedDB persistence, and JSON import/export.
+## Part C — Verification
 
-### Part B — Fix only critical defects confirmed by Part A
-Prioritize:
-1. Prevent duplicate XP awards for the same source activity.
-2. Ensure completed habit/mission actions and their XP event are persisted consistently.
-3. Ensure local data survives reload and app restart.
-4. Validate imported JSON before replacing current data.
-5. Prevent invalid or partial imports from destroying current user data.
-6. Correct critical calculation or date-boundary bugs discovered in progression/streak logic.
+- Production build passes.
+- Lint passes or remaining issues are documented.
+- Tests cover first install, returning user, read failure, write failure, duplicate XP, valid import, invalid import, and restore.
+- No existing IndexedDB/localStorage keys are renamed as part of the brand change.
+- No existing user data is deleted or silently replaced.
+- Mobile layout remains usable on narrow screens.
 
-Do not rewrite systems if they already pass verification.
+## Out of scope
 
-### Part C — Verification and report
-- Run npm run build.
-- Run npm run lint.
-- Add or update focused automated tests for critical XP, progression, and import-validation behavior using the smallest suitable test setup.
-- If introducing a test dependency is necessary, explain why and keep it limited.
-- Test fresh data, existing data, duplicate completion, reload persistence, invalid import, and valid restore.
-- Report exact commands and outcomes. Do not claim tests passed unless they were actually run.
+- No AI API integration.
+- No cloud sync or account system.
+- No subscriptions or payment processing.
+- No generated fantasy story system.
+- No broad UI redesign.
+- No deletion of existing modules.
+- No database key rename or destructive schema migration.
 
-## 4. Expected file boundaries
+## Completion report
 
-Potential files to inspect:
-- src/App.tsx
-- src/context/EvolveContext.tsx
-- src/db/indexedDb.ts
-- src/engine/progression.ts
-- src/types/evolve.ts
-- Relevant existing views under src/views/
-- package.json only if a test command or minimal test dependency is justified.
-
-Only edit files where a verified defect or necessary test requires a change. Do not create duplicate versions of existing systems.
-
-## 5. Explicitly out of scope
-
-- No complete UI redesign.
-- No new AI integration.
-- No cloud database or synchronization.
-- No subscription or payment system.
-- No fantasy story generator.
-- No new social features.
-- No broad module expansion.
-- No replacement of the existing IndexedDB architecture without evidence.
-- No deleting existing views simply because they are outside MVP scope.
-- No removal of the planner view in this update; product/navigation alignment should be handled as a separately reviewed UX task.
-
-## 6. Acceptance criteria
-
-Update 01 is complete when:
-- A concise feature audit is added to the repository or included in the completion report.
-- Baseline build and lint results are recorded.
-- Habit/mission XP behavior has been traced and tested.
-- Duplicate reward behavior is verified.
-- IndexedDB persistence behavior is verified.
-- JSON import is proven safe for both valid and invalid input.
-- Any critical defects found in scope are fixed with focused regression coverage.
-- No unrelated features or styling have been changed.
-- Final report lists files changed, tests run, outcomes, limitations, and recommended Update 02.
-
-## 7. Update 02 preview
-
-After Update 01 is verified, the likely next update is **MVP onboarding and life-area setup**:
-- Welcome / Get Started.
-- Lightweight local profile and character setup.
-- Life-area selection.
-- Edit selected life areas later.
-- Persist onboarding state.
-- Connect selected areas to the dashboard.
-
-Do not begin Update 02 until Update 01's audit confirms the foundation is safe to extend.
-
-## 8. Instructions for the coding agent
-
-Work only in the repository's existing architecture. Read relevant files before editing. Make small, reviewable changes. Do not regenerate the project. Do not assume a feature works because a component or function exists. Preserve user data and backward compatibility. If the requested scope cannot be completed safely, stop and report the blocker instead of inventing a workaround.
-
-**Deliverable:** A verified baseline and only the necessary reliability fixes, with a concise implementation report.
+Record files changed, migration impact, exact commands, test results, known limitations, and the next smallest update. Only move to onboarding and dashboard refinement after data safety is verified.
