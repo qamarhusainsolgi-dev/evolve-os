@@ -91,7 +91,7 @@ Users can add or remove areas later. Selected areas influence dashboard content,
 | AI Mentor | Optional intelligent assistant |
 | Settings | Privacy, backup, and customization |
 
-Final navigation and screen hierarchy should be established during UX design.
+The approved visual direction is documented in [Design System](./DESIGN-SYSTEM.md): Modern Dashboard with a white/off-white foundation, black typography, controlled red accents, and selective glassmorphism. Navigation and detailed screen hierarchy remain subject to usability validation.
 
 ## 6. Dashboard
 
@@ -107,6 +107,21 @@ The dashboard combines:
 - Recommendations and progress insights.
 
 The dashboard must be mobile-first, clean, customizable, and not overwhelming. Users should be able to understand their next useful actions without being forced into a separate calendar or time-blocking planner.
+
+### 6.1 Approved visual direction
+
+**Selected concept: Modern Dashboard (Concept 2).** This is the balanced direction between the clean Minimal Glass concept and the immersive Fantasy Gateway concept.
+
+- Use a white/off-white base, black/dark typography, neutral greys, and a restrained crimson/coral red accent.
+- Use modern glassmorphism selectively for emphasis, floating controls, selected summary panels, and overlays; do not make every card translucent.
+- Keep primary information on high-contrast, readable surfaces. Avoid placing long text over busy imagery or blur.
+- Keep real-life productivity practical and immediately understandable. Fantasy content may use richer artwork and atmosphere while retaining the same red/white/black identity.
+- Use Inter for interface text and Cinzel sparingly for fantasy titles.
+- Design for narrow mobile screens, touch-friendly controls, reduced motion, and low-end Android performance.
+- Treat the generated three-concept image as visual ideation, not production UI or proof of implementation.
+- Detailed tokens and component guidance live in [Design System](./DESIGN-SYSTEM.md).
+
+The selected direction is a product design decision; implementation remains subject to the roadmap and data-safety priority.
 
 ## 7. Habit Builder and Tracker
 
