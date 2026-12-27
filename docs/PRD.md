@@ -3,16 +3,16 @@
 **Version:** 1.0  
 **Status:** Core product decisions completed; detailed technical specifications remain phase-based  
 **Product:** OYL  
-**Category:** All-in-One Human Development System  
+**Category:** Personal Life Operating System and Adaptive Human Development Experience  
 **Tagline:** Your Life. Your Journey. Your Progress.
 
 ---
 
 ## 1. Product vision
 
-OYL is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
+OYL is a private, mobile-first Personal Life Operating System that helps users transform their real lives through goals, habits, practical development, adaptive knowledge, and measurable progress. A unique living fantasy story evolves alongside each user's goals, interests, and actions.
 
-Users develop themselves at their own pace. Their actions build habits, habits support goals, progress earns rewards, and their fantasy world evolves alongside their real journey.
+OYL does not simply put a fantasy skin over a task tracker. It connects real-life development, contextual knowledge, practical skill-building, and an evolving personal story. The story reflects the user's journey; it never replaces real-world action.
 
 OYL combines:
 1. A Personal Life Operating System.
@@ -279,52 +279,87 @@ Journey completion means fulfilling defined requirements, not achieving perfecti
 
 ## 11. Living Fantasy Universe
 
-The fantasy universe is a major differentiating feature. It is connected to real-life development.
+The fantasy story is unique to each user. It is not a fixed plot with a few personalized names. Its setting, character identity, relationships, conflicts, opportunities, and chapters evolve from the user's selected goals, interests, preferences, and verified real-life actions.
 
-The user reads a personalized story that evolves as they make progress. This is a reader-style experience, not a separate kingdom-management game.
+The full rules are documented in [Living World Simulation](./LIVING-WORLD-SIMULATION.md).
 
-### 11.1 Three layers
+### 11.1 Personal world and identity
+- Each user receives a distinct story configuration and persistent world state.
+- One primary current character identity provides narrative coherence, while multiple skills and interests can develop simultaneously.
+- Character identity, responsibilities, career, and status may evolve as the user's real goals and progress change.
+- Starting paths (student, merchant, creator, explorer, and others) are starting contexts, not permanent classes.
+- Do not assume a user has started a business merely because they selected a business-related goal.
 
-**Great Kingdoms — Shared world**
-- One common universe and core lore for all users.
-- Shared kingdoms, history, factions, guilds, locations, and world events.
-- Establishes a consistent fantasy setting.
+### 11.2 Real-life actions drive story events
+- Map each approved real-life task, habit, milestone, or rest day to an appropriate fictional event.
+- Preserve the meaning and completion state of the original action.
+- Partial, skipped, rescheduled, and missed actions must be reflected accurately.
+- AI must never fabricate completed real-life work or award real XP through story generation.
+- Users who miss tasks can still read, explore, and interact with the world.
 
-**Personal Kingdoms — Unique world**
-- Each user receives a personalized kingdom and story.
-- It evolves according to goals, achievements, habits, quests, and development.
-- The user's fictional role may evolve—for example, adventurer, guild leader, prince, king, or legendary hero—according to story progression.
+### 11.3 Living story and free interaction
+- Chapters may be presented automatically in a reader-style experience.
+- Users may freely initiate natural-language conversations with story characters.
+- Introduce mentors, friends, rivals, teachers, family, guild members, and companions as appropriate.
+- Characters retain consistent personalities and relationship histories.
+- Character interaction is optional; no dialogue choice is mandatory to continue.
+- Story arcs have coherent beginnings, developments, turning points, and resolutions.
+- Preserve important events and unresolved threads in structured story memory.
 
-**Hidden Realms — Exclusive discoveries**
-- Unlock through significant milestones and achievements.
-- Contain special chapters, locations, lore, and rewards.
-- Reward meaningful progress rather than repetitive activity.
+### 11.4 Time and consequences
+- Real-life calendar deadlines continue independently of app usage.
+- Fictional story time pauses when the user is away or simulation is paused.
+- Fictional deadlines do not expire during a paused simulation.
+- Character aging happens gradually at meaningful milestones, not every task or calendar day.
+- Missed actions may cause proportionate fictional setbacks, but never XP loss, humiliation, forced catch-up, permanent relationship destruction, character death, or irreversible dead ends.
+- Returning users resume from saved state without a catch-up burden.
 
-### 11.2 Story experience
+### 11.5 Free-time experience
+Completing planned responsibilities may unlock celebration scenes or additional story moments, but OYL must not lock all fantasy enjoyment behind task completion. Reading, exploring, and optional character interaction remain available on difficult days and rest days.
 
-- Reader-style experience with automatically generated chapters.
-- No interactive story choices or kingdom-management gameplay.
-- Chapters remain saved in a story library.
-- Users read at their own pace.
-- New chapters reflect real-life progress.
-- AI-generated content is optional, with a fallback experience when AI is unavailable.
+Fantasy status is fictional and must never be presented as a real-world qualification, financial status, or social standing.
 
-Fantasy status is fictional and must never be presented as a real-world qualification, achievement, or financial/social status.
+## 12. Adaptive Knowledge and Skill Development
 
-## 12. Learning and Skill Development
+**Selected approach: Hybrid knowledge discovery and hybrid skill development.** OYL is not a conventional course platform. It does not require users to complete video courses, lengthy lessons, or a fixed curriculum.
 
-**Selected approach: Habit tracking plus dedicated learning modules.**
+### 12.1 Knowledge discovery
+OYL identifies relevant development areas using:
+- The user's chosen goals.
+- The user's stated interests and preferences.
+- Evidence from user-approved tasks, answers, simulations, practical work, and reflections.
 
-Potential capabilities:
-- Create learning paths.
-- Add subjects and skills.
-- Break learning objectives into milestones.
-- Track lessons, practice, and study sessions.
-- Record learning progress.
-- Connect learning activities to habits and quests.
-- Award XP and achievements for meaningful progress.
+Users always retain final control and can accept, edit, prioritize, or reject suggestions.
 
-Support different kinds of development, not only academic education. Content sources, curriculum scope, and any content licensing requirements must be decided before launch.
+### 12.2 Development loop
+**Relevant knowledge → simulated practice → real-world application → feedback → gradual improvement.**
+
+Knowledge is contextual and on demand:
+- Explain a concept when it becomes relevant.
+- Use concise explanations and practical examples.
+- Offer deeper explanations when requested.
+- Create realistic practice scenarios.
+- Suggest manageable, optional real-world applications.
+- Give constructive feedback and a next improvement.
+- Adapt challenge difficulty to demonstrated progress and user preference.
+
+External courses or resources may be used if the user chooses, but they are not mandatory and are not the core OYL experience.
+
+### 12.3 Goal-relevant capability development
+For a business-related goal, OYL may help users develop customer understanding, communication, sales, problem-solving, negotiation, decision-making, strategic thinking, basic financial literacy, planning, and leadership. For other goals, it identifies the capabilities relevant to that user's chosen direction.
+
+OYL must not automatically instruct users to start a company, spend money, buy inventory, invest, or make major life decisions. Practical real-world exercises must be safe, proportionate, optional, and approved by the user.
+
+### 12.4 Skill measurement
+Keep effort and ability distinct:
+- **XP / experience** represents eligible effort and practice.
+- **Competency** represents demonstrated ability.
+- **AI assessment** interprets evidence from answers, simulations, practical work, and reflections.
+- **User control** allows review, correction, challenge, or hiding an assessment.
+
+Illustrative competency stages: Beginner, Developing, Capable, Advanced, Expert. These are descriptive product indicators, not accredited qualifications or validated judgments of personal worth. Reading an explanation alone does not establish competence. If evidence is insufficient, OYL must say so rather than invent a rating.
+
+The detailed rules are documented in [Living World Simulation](./LIVING-WORLD-SIMULATION.md).
 
 ## 13. Optional Journal and Mood Tracking
 
@@ -349,34 +384,34 @@ Mood and journal data should receive appropriate privacy protections.
 
 ## 14. AI Mentor
 
-**Selected approach: Full optional AI mentor, with user approval for important changes.**
+**Selected approach: Optional adaptive AI mentor, including an in-world story mentor.**
 
-OYL must remain useful when AI is disabled or unavailable.
+The mentor can be both a practical development guide and a persistent character inside the user's fantasy world. Its identity, role, personality, and teaching style should fit the user's story context (for example, academy professor, experienced merchant, master artisan, or trainer).
 
 When enabled, AI may:
-- Analyze development progress.
-- Review habits and consistency.
-- Recommend realistic improvements.
-- Help users overcome habit difficulties.
-- Explain progress and patterns.
-- Assist with learning.
-- Recommend quests.
-- Generate personalized fantasy chapters.
-- Help users understand strengths and improvement opportunities.
+- Analyze user-approved progress and identify relevant development needs.
+- Explain knowledge in context rather than forcing a course.
+- Create realistic simulations and practical challenges.
+- Give feedback on user attempts and suggest improvements.
+- Recommend manageable next actions related to user-selected goals.
+- Generate personalized story chapters and character dialogue.
+- Remember approved story facts, character relationships, and unresolved narrative threads.
+- Support the user when progress stalls without blame or pressure.
 
-### AI control rules
+### AI control and evidence rules
+- Users can enable or disable AI and control what data may be shared.
+- Share only the minimum context needed for the current task.
+- AI cannot silently change goals, schedules, tasks, or important personal data.
+- Real-world tasks and major decisions require user approval.
+- AI must respect available time, ability, resources, and responsibilities.
+- AI cannot fabricate real-life task completion, skill evidence, or achievements.
+- Story generation cannot modify real-life records or award XP.
+- Competency assessments must cite the evidence considered and communicate uncertainty.
+- AI must not present fictional mentor dialogue as professional medical, legal, or financial advice.
+- Provider credentials must never be exposed in frontend code.
+- Core tracking and saved story access must have non-AI fallbacks.
 
-- Users can enable or disable AI.
-- Users decide what information can be shared with AI.
-- AI cannot force habit changes.
-- AI cannot autonomously change important goals or life decisions.
-- Important changes require user approval.
-- AI must respect available time, circumstances, and resources.
-- AI must not recommend unrealistic tasks or major financial/business decisions as ordinary habit-building assignments.
-- AI provider credentials and secret keys must never be exposed in frontend code.
-- Core functionality must have non-AI fallbacks.
-
-AI is an assistant, not the owner of the user's life.
+AI is a guide and storyteller, not the owner of the user's life.
 
 ## 15. Analytics and Progress
 
@@ -531,7 +566,7 @@ Preserve the existing project architecture and working functionality. Do not reg
 | QuestLog | Quest completion records |
 | Achievement | Unlocked achievements |
 | Story | Fantasy universe and lore |
-| StoryChapter | Saved chapters |
+| StoryChapter | Saved chapters and narrative snapshots |\n| StoryEvent | Verified real-life event mapped to a fictional event |\n| StoryCharacter | Persistent fictional character profile |\n| CharacterRelationship | Relationship state and interaction history |\n| StoryArc | Structured narrative arc and unresolved threads |\n| StoryState | Story clock, pause state, current location, and continuity |\n| SkillEvidence | User-approved evidence from practice and application |\n| SimulationAttempt | Scenario prompt, user attempt, and feedback |\n| CompetencyAssessment | Evidence-based, revisable skill assessment |\n| KnowledgeInteraction | Contextual explanation and user feedback |
 | JournalEntry | Optional journal records |
 | MoodEntry | Optional mood records |
 | LearningPath | Learning objectives |
@@ -650,7 +685,7 @@ The core product direction is established, but the following need detailed desig
 - Attribute calculation and balancing.
 - Journey completion requirements.
 - Quest generation and recommendation rules.
-- Fantasy universe lore and story-generation rules.
+- Fantasy world canon, personalized world generation, structured story memory, and character-interaction rules.\n- Story clock, pause/resume, fictional deadlines, and character-aging rules.\n- Goal-to-knowledge mapping, simulation design, and competency evidence standards.
 - AI provider, usage limits, and subscription costs.
 - Cloud backup provider and conflict resolution.
 - Subscription prices, tiers, and payment providers.
