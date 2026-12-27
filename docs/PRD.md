@@ -700,7 +700,7 @@ The core product direction is established, but the following need detailed desig
 - AI provider, usage limits, and subscription costs.
 - Cloud backup provider and conflict resolution.
 - Subscription prices, tiers, and payment providers.
-- Learning content sources and curriculum structure.
+- Contextual knowledge sources, quality standards, and content safety rules.
 - Notification permissions and supported device behavior.
 
 These are implementation decisions, not reasons to delay building the foundation.
@@ -720,9 +720,9 @@ Not part of the initial product:
 
 ## 25. Final Product Definition
 
-OYL is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
+OYL is a private, mobile-first Personal Life Operating System that connects real-life goals, habits, practical development, adaptive knowledge, and evidence-based skill growth with RPG progression and a unique living fantasy world shaped by each user's goals, interests, and actions.
 
-Users develop themselves at their own pace. Their actions build habits, habits support goals, progress earns rewards, and their fantasy world evolves alongside their real journey.
+Users develop themselves at their own pace. Their real actions drive measurable progress and shape a persistent fantasy story, while contextual knowledge, simulations, and feedback help them build capabilities that matter in their chosen direction.
 
 **AI is optional. Progress is personal. The user stays in control.**
 
