@@ -9,7 +9,7 @@ const PREFS_STORAGE_KEY = 'evolve_preferences_v1';
 
 export const DEFAULT_PREFERENCES: UserPreferences = {
   displayName: 'Operator',
-  motto: 'Build yourself. Track your progress. Evolve every day.',
+  motto: 'Own your life. Build steady progress.',
   dailyXpTarget: 150,
   currencySymbol: '$',
   aiApiEndpoint: '',
