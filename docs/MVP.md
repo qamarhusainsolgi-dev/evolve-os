@@ -1,4 +1,4 @@
-# EVOLVE MVP Definition
+# OYL MVP Definition
 
 **Version:** 1.0  
 **Status:** Proposed scope based on the approved PRD and preliminary repository review  
@@ -6,7 +6,7 @@
 
 ## 1. MVP objective
 
-Deliver the smallest complete, reliable version of EVOLVE that proves its central promise:
+Deliver the smallest complete, reliable version of OYL that proves its central promise:
 
 **A user can choose what to improve, build and track habits, work toward personal goals, complete useful quests, earn fair progression rewards, and keep progress safely on their own device.**
 
@@ -14,7 +14,7 @@ The MVP is not the full long-term vision. It establishes a dependable real-life 
 
 ## 2. Target MVP user journey
 
-1. Open EVOLVE and understand its purpose.
+1. Open OYL and understand its purpose.
 2. Complete lightweight first-run setup and create a local profile/character.
 3. Select life areas to focus on.
 4. Create at least one personal goal.
