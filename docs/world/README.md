@@ -29,6 +29,10 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 - [Important characters and Admin Steward](./CHARACTERS-AND-ADMIN-STEWARD.md)
 - [Admin panel requirements](./ADMIN-PANEL-SPEC.md)
 
+## Future plans and roadmap
+
+- [Aetheria future worldbuilding and development plans](./FUTURE-PLANS.md)
+
 ## First playable region — Greywatch March
 
 The first regional prototype is Greywatch March, a frontier territory under House Valemont in Aurelia. These documents define its settlements, route graph, daily life, factions, laws, economy, ecology, exploration sites, and quest framework. Local details are provisional until explicitly approved. They are specifications, not implemented application features.
