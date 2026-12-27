@@ -70,7 +70,14 @@ Bloodline alone does not guarantee ability, virtue, loyalty, magical aptitude, o
 **Political vulnerability:** a weak or careless monarch may be refused confirmation or lose assembly cooperation.  
 **Genealogy status:** no individual ruler or heir fixed.
 
-## 3. Great and prominent noble houses
+## 3. Detailed family trees
+
+- [House Valemont — family tree and succession](./HOUSE-VALEMONT-FAMILY-TREE.md): the Margrave, designated heir, reserved parent/sibling slots, household offices, and inheritance framework.
+- [House Solaryn — royal family tree and succession](./HOUSE-SOLARYN-ROYAL-FAMILY-TREE.md): Princess Elira's confirmed house membership and betrothal, with royal parentage and succession deliberately unresolved.
+
+These documents preserve unknown relationships rather than inventing family members. The Valemont–Solaryn betrothal remains the established same-kingdom alliance.
+
+## 4. Great and prominent noble houses
 
 ### House Valemont — Aurelia
 **Title and role:** Margrave house; guards a strategically important western frontier passage under a royal charter.  
@@ -130,7 +137,7 @@ Bloodline alone does not guarantee ability, virtue, loyalty, magical aptitude, o
 **Internal tension:** secrecy protects livelihoods, but excessive secrecy can conceal hazards and block innovation.  
 **Story role:** central to questions of magical industry, weapon standards, and ethical craft.
 
-## 4. Other influential family networks
+## 5. Other influential family networks
 
 ### House Orinth — magical lineage
 Specializes in wardcraft and protective architecture. Its influence comes from expertise and contracts, not automatic noble precedence. Whether it holds a noble title depends on the jurisdiction and must be recorded separately.
@@ -144,7 +151,7 @@ Maintains route knowledge, courier stations, mapmaking, and expedition support. 
 ### Embervein Clans — artisan family network
 A group of craft lineages rather than one simple nuclear family. They preserve forge traditions and magical alloy techniques. Clan membership, workshop rights, and political representation require separate records.
 
-## 5. Marriage, alliance, and cadet branches
+## 6. Marriage, alliance, and cadet branches
 
 A marriage can create kinship, diplomatic expectations, inheritance questions, and new household affiliations. It does not automatically transfer a title, territory, or command. Record:
 - Both characters' identities and consent.
@@ -156,7 +163,7 @@ A marriage can create kinship, diplomatic expectations, inheritance questions, a
 
 Cadet branches should receive distinct IDs, seats, assets, and succession relationships. Do not create a new sibling, spouse, child, or heir merely to fill a family tree.
 
-## 6. Genealogy data model
+## 7. Genealogy data model
 
 Each family member should have a stable character ID and explicit relationships:
 - biological parent / child (only when established);
@@ -173,7 +180,7 @@ Each family member should have a stable character ID and explicit relationships:
 
 Every relationship has a start event, optional end event, evidence or source, public visibility, and canon status. A family tree is derived from these records; it is not an independently editable picture that can contradict them.
 
-## 7. Creator rules
+## 8. Creator rules
 
 - Do not infer a character's personality or skill from their surname.
 - Do not treat every family as united behind its head.
