@@ -18,7 +18,8 @@ Start with students and young adults who want more structure, consistency, learn
 5. **Guidance:** optional AI suggestions with clear consent and approval.
 6. **Adaptive development:** contextual knowledge, simulated practice, real-world application, feedback, and evidence-based skill growth.
 7. **Living story:** a unique fantasy world shaped by the user's goals, interests, actions, and character relationships.
-8. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
+8. **Persistent memory:** durable achievement history, world canon, event ledger, character and relationship memory, and reliable AI context retrieval.
+9. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
 
 ## Non-negotiable principles
 - Real life comes before app engagement.
@@ -48,6 +49,10 @@ Existing modules should be audited and selectively integrated. Do not delete use
 - RPG language motivates but never replaces clear real-world labels.
 - Keep onboarding short, skippable, and editable.
 - Respect accessibility, readable contrast, and reduced motion.
+
+## Persistent memory principle
+
+OYL—not the AI provider—owns the user's life history and story continuity. Keep structured, versioned records in local-first storage; treat AI summaries as rebuildable caches; validate generated changes against canonical state; and make complete history exportable. See [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md). This foundation is mandatory before AI-generated living-story features ship.
 
 ## Trust and data architecture
 - Keep the existing IndexedDB data compatible during the rebrand.
