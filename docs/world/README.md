@@ -20,6 +20,8 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 - [Expanded world chronology and historical foundations](./WORLD-CHRONOLOGY-AND-HISTORY.md)
 - [Detailed kingdom profiles and foundations](./KINGDOM-PROFILES-AND-FOUNDATIONS.md)
 - [Family histories and genealogy foundations](./FAMILY-HISTORY-AND-GENEALOGIES.md)
+- [House Valemont — family tree and succession](./HOUSE-VALEMONT-FAMILY-TREE.md)
+- [House Solaryn — royal family tree and succession](./HOUSE-SOLARYN-ROYAL-FAMILY-TREE.md)
 - [Important characters and background roster](./IMPORTANT-CHARACTERS-ROSTER.md)
 - [The Margrave's Heir — complete character dossier](./THE-MARGRAVES-HEIR-COMPLETE-DOSSIER.md)
 - [Kingdoms, government, law and diplomacy](./KINGDOMS-AND-LAWS.md)
