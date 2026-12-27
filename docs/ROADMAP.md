@@ -120,37 +120,41 @@ Exit criteria:
 - Journey completion never deletes legacy progress.
 - Rewards are transparent and reproducible.
 
-### Phase 6 — Fantasy Universe
-**Outcome:** The user can read a story that evolves with verified progress.
+### Phase 6 — Personalized Living World Foundation
+**Outcome:** Every user has a coherent fantasy story state that reflects their own goals and verified actions.
 
 Work:
-- Shared Great Kingdoms lore and canon.
-- Personal Kingdom story profile.
-- Story library and saved chapters.
-- Milestone-driven story events.
-- Hidden Realm unlock rules.
-- Non-AI story templates/fallback.
-- Clear separation between fictional roles and real-world status.
+- Unique personal world configuration and flexible character identity.
+- Deterministic mapping from real-life events to story events.
+- Story clock with pause/resume and fictional deadline rules.
+- Structured story arcs, saved chapters, and continuity state.
+- Non-punitive narrative consequences and free-time access.
+- Non-AI story templates and fallback.
 
 Exit criteria:
-- Story changes are triggered by meaningful, verified milestones.
-- Existing chapters remain saved.
-- Story generation cannot award itself XP or fabricate real-life achievements.
-- Feature works in a limited non-AI mode.
+- Only verified real-life events trigger corresponding story progress.
+- Missed tasks never remove XP or create irreversible story failure.
+- Story time pauses when the user is away.
+- Existing chapters and story state survive app restarts.
+- Story logic cannot write to real-life goals, habits, or XP.
 
-### Phase 7 — Learning, journal, and mood expansion
-**Outcome:** More development domains become first-class modules.
+### Phase 7 — Adaptive Knowledge and Skill Development
+**Outcome:** Users build useful capabilities through contextual knowledge and practice, not mandatory courses.
 
 Work:
-- Learning paths, skills, practice records, and milestones.
-- Optional journal improvements.
-- Optional mood check-ins with private-by-default handling.
-- Domain-specific analytics.
+- Goal-, preference-, and evidence-based knowledge discovery.
+- Short on-demand explanations and practical examples.
+- Realistic AI or deterministic simulations.
+- Optional, manageable real-world application challenges.
+- Feedback, reflection, and difficulty adaptation.
+- Separate XP/effort records from competency evidence and assessment.
+- Optional journal and mood improvements remain separate and user-controlled.
 
 Exit criteria:
-- Modules remain optional where the PRD says optional.
-- Users can use OYL without mood or journal data.
-- Learning progress is linked to real activities and goals.
+- Users can benefit without enrolling in a course or completing a video curriculum.
+- Competency claims require evidence; insufficient evidence remains unassessed.
+- Users can review and challenge AI feedback.
+- Practical actions are optional and cannot silently create major life obligations.
 
 ### Phase 8 — Optional AI Mentor
 **Outcome:** AI enhances the product without becoming a dependency.
@@ -158,10 +162,11 @@ Exit criteria:
 Work:
 - AI settings and consent controls.
 - Explicit data-sharing scope.
-- Progress summaries and habit suggestions.
-- Learning assistance.
-- Quest recommendations.
-- Optional story generation.
+- Progress summaries and user-approved suggestions.
+- Contextual knowledge explanations and scenario feedback.
+- Goal-relevant capability recommendations.
+- Optional story chapter generation and in-world mentor dialogue.
+- User-initiated character conversations.
 - Approval flow for changes to user data.
 - Usage limits, cost controls, and non-AI fallback.
 
@@ -197,8 +202,9 @@ Exit criteria:
 | P0 | Data safety, local persistence, core habit/goal/quest loop, fair XP |
 | P1 | Onboarding, life areas, adaptive tracking, useful dashboard |
 | P2 | Advanced habit options, analytics, learning module depth |
-| P3 | RPG journey system and fantasy universe |
-| P4 | Optional AI, cloud sync, subscription infrastructure |
+| P3 | RPG journey system and deterministic living-world foundation |
+| P4 | Adaptive knowledge, simulations, and evidence-based competency |
+| P5 | Optional AI narrative/mentor, cloud sync, and subscription infrastructure |
 
 This is a delivery guide, not a statement that lower-priority PRD features are unimportant.
 
