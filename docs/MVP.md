@@ -120,7 +120,7 @@ These remain in the long-term PRD but should not delay the first reliable releas
 - Separate daily planner and time-blocking calendar.
 - Complex attribute balancing and elaborate rank tiers.
 
-The fantasy universe is a major differentiator, but the MVP should first establish reliable progression events and milestone data. A small static story preview may be added only if it does not delay the core loop; label it clearly as a preview, not a fully dynamic universe.
+The fantasy universe is a major differentiator, but the first core MVP should establish reliable real-life achievement events, durable history, schema versioning, and complete backup/restore. A small static story preview may be added only if it does not delay the core loop; label it clearly as a preview, not a fully dynamic universe. Before AI-generated story chapters or persistent character conversations ship, the complete [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md) must be implemented and pass its continuity tests.
 
 ## 5. MVP release gates
 
