@@ -62,3 +62,11 @@ The future product direction is specified in [Living World Simulation](./LIVING-
 ## Completion report
 
 Record files changed, migration impact, exact commands, test results, known limitations, and the next smallest update. Only move to onboarding and dashboard refinement after data safety is verified.
+
+## Living World scope commitment
+
+The Aetheria World Bible has been created under [docs/world](./world/README.md). Treat it as an approved initial product direction and provisional canon reference, not as implemented functionality. The Living World is a core OYL development track and must be included in the roadmap after the current data-safety update.
+
+The next engineering task remains Update 01: fix IndexedDB read/write failure handling, validated atomic backup restore, XP result semantics, and regression coverage. Do not mix world-system implementation into Update 01. Once the safety gate passes, begin W0 (world schemas, stable IDs, canon registry, event ledger and backup coverage), then deliver one coherent playable region and expand incrementally.
+
+Every future world feature must preserve kingdom-specific law, magic limits, economic consistency, character agency, family/relationship continuity, hidden-knowledge boundaries, event provenance, and Admin audit history. AI-generated content is a proposal until validated and accepted. The private Admin Panel must never be confused with the protagonist's in-world legal authority.
