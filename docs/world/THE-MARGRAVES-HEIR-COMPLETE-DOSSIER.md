@@ -122,7 +122,7 @@ Potential supporting roles, not yet named:
 
 ## 4. Betrothal agreement and legal framework
 
-**Agreement ID:** `treaty_betrothal_valemont_solar yn` (implementation ID to normalize as `treaty_betrothal_valemont_solar yn` only if spaces are not permitted; preferred stable ID: `treaty_betrothal_valemont_solar`).
+**Agreement ID:** `treaty_betrothal_valemont_solar`.
 
 The agreement should eventually record:
 1. The identities and legal capacity of both parties.
