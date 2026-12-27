@@ -2,16 +2,18 @@
 
 **Your Personal Life Operating System.**
 
-OYL helps people build a life they choose through manageable habits, user-owned goals, practical quests, learning, and RPG-inspired progression.
+OYL is a Personal Life Operating System that connects real-life goals, habits, practical development, adaptive knowledge, and measurable progression with a unique living fantasy story shaped by each user's interests and actions.
 
 > Real-life progress comes first. The game layer makes progress visible and motivating; it never replaces real life.
 
 ## Product direction
 
-OYL combines three ideas:
-- **Life OS:** a private place to organize personal development.
-- **Real-life RPG:** progress earns transparent character experience and achievements.
-- **Optional AI mentor:** guidance and suggestions that never take control away from the user.
+OYL combines four connected systems:
+- **Life OS:** a private place to organize goals, habits, priorities, and personal development.
+- **Real-life progression:** effort earns transparent XP while demonstrated ability is assessed separately.
+- **Adaptive development:** contextual knowledge, simulated practice, optional real-world application, and feedback—not mandatory courses.
+- **Living fantasy story:** a unique world, evolving character, persistent relationships, and optional character conversations shaped by the user's real journey.
+- **Optional AI mentor:** practical guidance and in-world mentorship that never takes control away from the user.
 
 ## Core principles
 
@@ -19,7 +21,7 @@ OYL combines three ideas:
 - No mandatory account or AI dependency for core use.
 - Users own their goals, habits, data, and decisions.
 - No shame, punishment, XP loss, or forced catch-up for missed habits.
-- Recommendations must be realistic and respect time, ability, money, and responsibilities.
+- Recommendations must be realistic and respect time, ability, money, and responsibilities.\n- Story consequences are fictional and non-punitive; story generation never fabricates real-life progress.\n- XP measures effort; competency requires evidence of ability.
 - Export and restore must protect user data.
 - Measure meaningful progress, not time spent in the app.
 
@@ -48,7 +50,7 @@ npm run lint
 - [MVP Definition](./docs/MVP.md)
 - [Development Roadmap](./docs/ROADMAP.md)
 - [Next Update](./docs/NEXT-UPDATE.md)
-- [Product Strategy](./docs/PRODUCT-STRATEGY.md)
+- [Product Strategy](./docs/PRODUCT-STRATEGY.md)\n- [Living World Simulation](./docs/LIVING-WORLD-SIMULATION.md)
 
 ## MVP focus
 
@@ -61,7 +63,7 @@ The first release should prove one dependable loop:
 5. Track progress and earn fair XP.
 6. Keep data safe on the user's device.
 
-AI, cloud sync, subscriptions, advanced analytics, and a large fantasy story system come later—only after the core loop is reliable and useful.
+The full living-world simulation, AI character interaction, adaptive knowledge engine, cloud sync, subscriptions, and advanced analytics are later phases. Build them incrementally after the core data and progression systems are reliable.
 
 ## Status
 
