@@ -54,6 +54,7 @@ npm run lint
 - [Next Update](./docs/NEXT-UPDATE.md)
 - [Product Strategy](./docs/PRODUCT-STRATEGY.md)
 - [Living World Simulation](./docs/LIVING-WORLD-SIMULATION.md)
+- [Persistent Memory Architecture](./docs/PERSISTENT-MEMORY-ARCHITECTURE.md)
 
 ## MVP focus
 
@@ -66,7 +67,7 @@ The first release should prove one dependable loop:
 5. Track progress and earn fair XP.
 6. Keep data safe on the user's device.
 
-The full living-world simulation, AI character interaction, adaptive knowledge engine, cloud sync, subscriptions, and advanced analytics are later phases. Build them incrementally after the core data and progression systems are reliable.
+The full living-world simulation, AI character interaction, adaptive knowledge engine, cloud sync, subscriptions, and advanced analytics are later phases. Before AI-generated story and character conversations launch, OYL must implement persistent, exportable life and world memory so continuity never depends on a temporary AI chat context. Build them incrementally after the core data and progression systems are reliable.
 
 ## Status
 
