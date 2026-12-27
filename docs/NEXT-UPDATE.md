@@ -8,7 +8,7 @@
 
 ## Objective
 
-Fix the highest-risk reliability problems in the existing OYL application before expanding features. This is a focused safety update, not a rebuild or visual redesign.
+Fix the highest-risk reliability problems in the existing OYL application before expanding features. This is a focused safety update, not a rebuild or visual redesign. The Modern Dashboard visual direction (Concept 2) is now approved and documented in [Design System](./DESIGN-SYSTEM.md); implementing that visual direction is a later scoped task after the data-safety baseline is verified.
 
 ## Confirmed findings
 
