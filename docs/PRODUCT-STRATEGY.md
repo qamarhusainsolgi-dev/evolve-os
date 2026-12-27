@@ -16,7 +16,7 @@ Start with students and young adults who want more structure, consistency, learn
 3. **Visible growth:** transparent XP, attributes, achievements, and history.
 4. **Reflection:** optional journal and mood check-ins.
 5. **Guidance:** optional AI suggestions with clear consent and approval.
-6. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
+6. **Adaptive development:** contextual knowledge, simulated practice, real-world application, feedback, and evidence-based skill growth.\n7. **Living story:** a unique fantasy world shaped by the user's goals, interests, actions, and character relationships.\n8. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
 
 ## Non-negotiable principles
 - Real life comes before app engagement.
@@ -35,7 +35,7 @@ A new user must be able to start without an account, select life areas, create g
 ## Scope discipline
 **MVP:** onboarding, local profile, life areas, dashboard, habits, goals, simple quests, fair progression, basic insights, safe local persistence, export/restore.
 
-**Later:** AI mentor, generated story chapters, shared world systems, cloud sync, subscriptions, advanced analytics, large content libraries, and social features.
+**Later:** adaptive AI mentor, personalized living-world simulation, character interaction, contextual knowledge and skill assessment, cloud sync, subscriptions, and advanced analytics. Avoid building a large mandatory course library or public social features.
 
 Existing modules should be audited and selectively integrated. Do not delete useful work or present unfinished modules as production-ready.
 
@@ -76,8 +76,8 @@ Do not optimize for screen time, notification opens, or perfect streaks.
 3. Simplify onboarding and dashboard around the core loop.
 4. Validate MVP with a small group of real users.
 5. Improve retention and usability using observed feedback.
-6. Add fantasy depth and optional AI only when the core is stable.
-7. Add opt-in cloud and paid features only after trust and demand are demonstrated.
+6. Add the living story in small slices: deterministic event mapping, persistent story state, pause/resume, then optional AI narrative and character interaction.\n7. Add contextual knowledge, simulations, real-world practice, and evidence-based competency assessment without turning OYL into a course platform.
+8. Add opt-in cloud and paid features only after trust and demand are demonstrated.
 
 ## Release rule
 Every update must be small, reversible, tested, and documented. Never mark a feature complete because a screen exists. Report exact files changed, commands run, test outcomes, and known limitations.
