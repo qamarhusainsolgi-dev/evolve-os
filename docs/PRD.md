@@ -450,7 +450,7 @@ Analytics should provide constructive insights rather than make users feel inade
 - No required community participation.
 - Personal progress remains private by default.
 
-The shared Great Kingdoms universe means common fictional lore, not shared personal user data.
+Users have private, individually generated story worlds by default. Any future common lore may be used as optional background canon, but personal story state and progress remain private and separate.
 
 ## 17. Data, Storage, Offline Functionality, and Backup
 
