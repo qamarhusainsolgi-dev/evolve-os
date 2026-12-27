@@ -128,6 +128,9 @@ Work:
 - Deterministic mapping from real-life events to story events.
 - Story clock with pause/resume and fictional deadline rules.
 - Structured story arcs, saved chapters, and continuity state.
+- Versioned persistent memory: real-life achievement history, append-only story event ledger, canonical world state, character profiles, relationships, and important interaction memories.
+- Bounded retrieval/context assembly, generated-content validation, user corrections, and atomic event/state persistence.
+- Portable master backup/export and restore for life and story history.
 - Non-punitive narrative consequences and free-time access.
 - Non-AI story templates and fallback.
 
@@ -135,7 +138,10 @@ Exit criteria:
 - Only verified real-life events trigger corresponding story progress.
 - Missed tasks never remove XP or create irreversible story failure.
 - Story time pauses when the user is away.
-- Existing chapters and story state survive app restarts.
+- Existing chapters and story state survive app restarts and long breaks.
+- Characters retain relevant shared experiences and consistent relationships after restart and restore.
+- AI context summaries can be rebuilt from canonical records; no critical history exists only in a chat transcript.
+- Export/restore preserves the full user-owned life and world history.
 - Story logic cannot write to real-life goals, habits, or XP.
 
 ### Phase 7 — Adaptive Knowledge and Skill Development
@@ -204,7 +210,7 @@ Exit criteria:
 | P2 | Advanced habit options, analytics, learning module depth |
 | P3 | RPG journey system and deterministic living-world foundation |
 | P4 | Adaptive knowledge, simulations, and evidence-based competency |
-| P5 | Optional AI narrative/mentor, cloud sync, and subscription infrastructure |
+| P5 | Persistent world memory foundation, then optional AI narrative/mentor, cloud sync, and subscription infrastructure |
 
 This is a delivery guide, not a statement that lower-priority PRD features are unimportant.
 
