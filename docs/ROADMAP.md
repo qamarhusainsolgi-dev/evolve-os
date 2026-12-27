@@ -239,3 +239,22 @@ Every implementation update must:
 9. Stop at the agreed scope; do not continue into the next phase automatically.
 
 A phase is complete only when its exit criteria are demonstrated, not when code has merely been generated.
+
+## Living World delivery track — committed scope
+
+The Aetheria Living World is a core OYL development track. It must be explicitly planned and delivered after the P0 data-safety foundation, not left as an unspecified future idea.
+
+| Track | Deliverable | Dependency |
+|---|---|---|
+| W0 | Versioned world schemas, canon registry, stable IDs, event ledger and backup coverage | Data safety |
+| W1 | One region, kingdom, locations, laws, timeline and deterministic world rules | W0 |
+| W2 | Currency, trade basics, families, factions, peoples and cultures | W0–W1 |
+| W3 | Academies, guilds, orders, ranks, rules and traditions | W0–W2 |
+| W4 | Protagonist, Margrave family, Princess, supporting characters and relationships | W0–W3 |
+| W5 | Story arcs, chapters, secrets, discoveries, hidden realms and continuity validation | W0–W4 |
+| W6 | Private Admin Panel, canon editing, audit history, proposal review and world backup/restore | W0–W5 |
+| W7 | Optional AI narrative and character interaction grounded in retrieved canon | W0–W6 |
+
+Do not build every kingdom and every character before proving the data model. Start with a coherent vertical slice and expand through migrations and regression tests. World content documents are the initial canon reference; structured records become operational truth once implemented.
+
+The world track does not supersede P0 safety work. The release order remains: data safety → core real-life loop → world data foundation and playable slice → deeper world systems and Admin Panel → AI narrative integration. Keep real-life progression and world progression linked through validated events, not direct AI edits.
