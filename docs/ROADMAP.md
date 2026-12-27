@@ -1,4 +1,4 @@
-# EVOLVE Development Phases and Release Roadmap
+# OYL Development Phases and Release Roadmap
 
 **Version:** 1.0  
 **Status:** Proposed implementation sequence  
@@ -6,7 +6,7 @@
 
 ## 1. Roadmap strategy
 
-Build EVOLVE in small, verifiable releases. Each phase should produce a usable improvement and preserve existing user data.
+Build OYL in small, verifiable releases. Each phase should produce a usable improvement and preserve existing user data.
 
 1. Stabilize the foundation.
 2. Complete the MVP real-life progress loop.
@@ -36,7 +36,7 @@ Exit criteria:
 - Next implementation update is scoped to a small set of files.
 
 ### Phase 1 — MVP foundation and first-run experience
-**Outcome:** A new user can start a local EVOLVE profile and understand the core system.
+**Outcome:** A new user can start a local OYL profile and understand the core system.
 
 Work:
 - Welcome / first-run setup.
@@ -149,7 +149,7 @@ Work:
 
 Exit criteria:
 - Modules remain optional where the PRD says optional.
-- Users can use EVOLVE without mood or journal data.
+- Users can use OYL without mood or journal data.
 - Learning progress is linked to real activities and goals.
 
 ### Phase 8 — Optional AI Mentor
