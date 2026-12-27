@@ -49,6 +49,11 @@ Existing modules should be audited and selectively integrated. Do not delete use
 - RPG language motivates but never replaces clear real-world labels.
 - Keep onboarding short, skippable, and editable.
 - Respect accessibility, readable contrast, and reduced motion.
+- Approved visual direction: **Modern Dashboard (Concept 2)** — white/off-white surfaces, black typography, restrained crimson/coral red accents, neutral greys, and selective glassmorphism.
+- Use glass as a hierarchy and emphasis tool, not a blanket treatment; keep dense information and long-form text on solid readable surfaces.
+- Keep daily productivity clean and fast; reserve richer fantasy artwork and atmosphere for the optional world experience.
+- Use Inter for UI and Cinzel sparingly for fantasy headings. Optimize blur, animation, and artwork for low-end mobile devices.
+- See [Design System](./DESIGN-SYSTEM.md) for approved tokens and usage rules.
 
 ## Persistent memory principle
 
