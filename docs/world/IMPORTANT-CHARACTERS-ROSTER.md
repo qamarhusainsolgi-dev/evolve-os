@@ -25,7 +25,7 @@ Characters have agency. They can disagree, refuse, make mistakes, change their m
 **House:** Valemont of Aurelia.  
 **Role:** Son and designated heir of a powerful Margrave.  
 **Home:** Greywatch March, within Aurelia.  
-**Status:** User-controlled protagonist; exact identity details intentionally open.
+**Status:** User-controlled protagonist. Current creator-proposed profile: Cayn Valemont, age 16 at story opening, dark hair, striking eyes, aristocratic appearance. Full previous-life memories retained. Exact visual details and other personal traits remain open; proposed details are not yet immutable canon.
 
 Raised within a frontier noble household, the heir has access to tutors, household officers, archives, riding grounds, military instruction, court introductions, and the practical responsibilities of a border territory. This access creates opportunity, but also expectations. The frontier contains farms, villages, trade roads, local leaders, soldiers, and people affected by every decision.
 
@@ -39,7 +39,9 @@ Raised within a frontier noble household, the heir has access to tutors, househo
 ### Growth paths
 Magic, swordsmanship, command, diplomacy, scholarship, trade, exploration, administration, and relationships may develop through evidence and choices. No path is automatically mastered because of birth.
 
-**Still unknown:** personal name, age, appearance, temperament, affinity, combat style, private ambitions, mother, siblings, and exact childhood events. Do not fill these without creator input.
+**Still unknown:** exact eye colour, hairstyle, height, build, voice, temperament, affinity, combat style, private ambitions, mother, siblings, previous-life biography and exact childhood events. Cayn's current name, age, and appearance direction are creator-proposed. Do not fill remaining details without creator input.
+
+**Reincarnation memory:** the creator has established that the protagonist retains full memories of his previous life. This gives him personal memories and perspective, not automatic knowledge of Aetheria.
 
 See [the complete character dossier](./THE-MARGRAVES-HEIR-COMPLETE-DOSSIER.md) for the full profile and relationship architecture.
 
