@@ -748,3 +748,13 @@ Users develop themselves at their own pace. Their real actions drive measurable 
 ---
 
 **Document note:** This PRD records the confirmed product decisions and a proposed development roadmap. It is the product-level source of truth; detailed technical specifications and implementation tasks should be created phase by phase after auditing the existing repository.
+
+## 16. Living World is a core development pillar
+
+The Aetheria Living World is an essential part of OYL's product identity and long-term development, not disposable flavour text or an optional cosmetic skin. OYL development must deliberately build the world systems defined in [World Bible](./world/README.md): kingdoms and jurisdiction-specific laws, currency and trade, academies, guilds, royal/noble/merchant/magical families, peoples and cultures, ancient history, magic rules, hidden realms, important characters, relationships, and the private Admin Panel.
+
+The world must be persistent, internally consistent, explorable, and extensible. Its canon, entities, events, relationships, and timeline must be stored as structured versioned data using the [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md). AI narration is not the database and cannot silently rewrite canon.
+
+**Development commitment:** After the existing data-safety foundation is secured, allocate explicit roadmap phases to the structured world foundation, world data and rules, protagonist and character systems, story continuity, and Admin Panel. Do not indefinitely defer the Living World as a vague future feature. Do not attempt to build every world subsystem in one release; ship coherent slices with tests and preserved data.
+
+The user's requested protagonist concept (Margrave's heir, betrothed to a princess of a major rival kingdom) and Admin Steward permissions are documented in the World Bible. Names and provisional lore remain editable through an explicit canon workflow.
