@@ -14,6 +14,10 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 
 ## World documents
 - [World foundations, cosmology, history and ancient mysteries](./WORLD-FOUNDATIONS-AND-ANCIENT-HISTORY.md)
+- [Expanded world chronology and historical foundations](./WORLD-CHRONOLOGY-AND-HISTORY.md)
+- [Detailed kingdom profiles and foundations](./KINGDOM-PROFILES-AND-FOUNDATIONS.md)
+- [Family histories and genealogy foundations](./FAMILY-HISTORY-AND-GENEALOGIES.md)
+- [Important characters and background roster](./IMPORTANT-CHARACTERS-ROSTER.md)
 - [Kingdoms, government, law and diplomacy](./KINGDOMS-AND-LAWS.md)
 - [Currency, trade, merchant houses and economy](./ECONOMY-AND-CURRENCY.md)
 - [Academies, guilds, training and traditions](./ACADEMIES-AND-GUILDS.md)
