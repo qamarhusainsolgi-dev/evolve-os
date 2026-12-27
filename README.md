@@ -27,6 +27,12 @@ OYL combines four connected systems:
 - Export and restore must protect user data.
 - Measure meaningful progress, not time spent in the app.
 
+## Visual direction
+
+The approved homepage direction is **Modern Dashboard (Concept 2)**: a modern light interface with white/off-white surfaces, black typography, restrained red accents, and selective glassmorphism. Daily productivity remains practical and readable; the optional fantasy world can be more atmospheric without changing the core identity. See [Design System](./docs/DESIGN-SYSTEM.md).
+
+This is an approved design direction, not a claim that the current app UI has already been redesigned.
+
 ## Current technical foundation
 
 - React + TypeScript + Vite
