@@ -28,7 +28,7 @@ import { ProfileView } from './views/ProfileView';
 import { SkillsView } from './views/SkillsView';
 
 const MENU_ITEMS: { id: SubView; label: string }[] = [
-  { id: 'dashboard', label: 'My Evolution (Dashboard)' },
+  { id: 'dashboard', label: 'Life Dashboard' },
   { id: 'attributes', label: 'Character Attributes (10)' },
   { id: 'habits', label: 'Discipline & Habits' },
   { id: 'missions', label: 'Missions & Quests' },
@@ -120,7 +120,7 @@ const EvolveShell: React.FC = () => {
     return (
       <div className="min-h-screen bg-black flex items-center justify-center">
         <div className="text-center space-y-2">
-          <p className="text-sm font-semibold tracking-[0.25em] uppercase text-white">EVOLVE</p>
+          <p className="text-sm font-semibold tracking-[0.25em] uppercase text-white">OYL</p>
           <p className="text-xs text-[#666666]">Loading local system...</p>
         </div>
       </div>
@@ -138,7 +138,7 @@ const EvolveShell: React.FC = () => {
             className="flex items-center gap-2.5 text-left"
           >
             <span className="text-sm font-semibold tracking-[0.22em] uppercase text-white">
-              EVOLVE
+              OYL
             </span>
             <Badge variant="muted">LVL {levelInfo.level}</Badge>
           </button>
@@ -235,7 +235,7 @@ const EvolveShell: React.FC = () => {
               ))}
             </div>
             <div className="border-t border-[#292929] p-4 text-[11px] text-[#666666]">
-              EVOLVE · Local-First Personal OS
+              OYL · Local-First Personal OS
             </div>
           </div>
         </div>
