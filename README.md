@@ -21,7 +21,9 @@ OYL combines four connected systems:
 - No mandatory account or AI dependency for core use.
 - Users own their goals, habits, data, and decisions.
 - No shame, punishment, XP loss, or forced catch-up for missed habits.
-- Recommendations must be realistic and respect time, ability, money, and responsibilities.\n- Story consequences are fictional and non-punitive; story generation never fabricates real-life progress.\n- XP measures effort; competency requires evidence of ability.
+- Recommendations must be realistic and respect time, ability, money, and responsibilities.
+- Story consequences are fictional and non-punitive; story generation never fabricates real-life progress.
+- XP measures effort; competency requires evidence of ability.
 - Export and restore must protect user data.
 - Measure meaningful progress, not time spent in the app.
 
@@ -50,7 +52,8 @@ npm run lint
 - [MVP Definition](./docs/MVP.md)
 - [Development Roadmap](./docs/ROADMAP.md)
 - [Next Update](./docs/NEXT-UPDATE.md)
-- [Product Strategy](./docs/PRODUCT-STRATEGY.md)\n- [Living World Simulation](./docs/LIVING-WORLD-SIMULATION.md)
+- [Product Strategy](./docs/PRODUCT-STRATEGY.md)
+- [Living World Simulation](./docs/LIVING-WORLD-SIMULATION.md)
 
 ## MVP focus
 
