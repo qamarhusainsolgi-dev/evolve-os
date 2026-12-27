@@ -2,7 +2,7 @@
 
 **Status:** Expanded provisional character bible.  
 **Purpose:** Give major political, institutional, and story characters stable motivations and narrative functions without prematurely fixing every detail.  
-**Canon rule:** Character profiles below are proposed foundations. They become established only after creator approval and creation of stable character records. The user's protagonist remains intentionally customizable.
+**Canon rule:** The protagonist's House Valemont identity and the same-kingdom Aurelia betrothal are creator-defined. Supporting character names and biographies remain proposals until approved.
 
 ## 1. Character design rules
 
@@ -17,118 +17,118 @@ Every recurring character must have:
 - A distinct narrative function; avoid duplicate characters who do the same job.
 - Canon status and last event that changed the record.
 
-Characters have agency. They can disagree, refuse, make mistakes, change their minds, and pursue goals while the protagonist is absent. The world clock nevertheless pauses while the user is away unless the user explicitly enables simulation.
+Characters have agency. They can disagree, refuse, make mistakes, change their minds, and pursue goals while the protagonist is absent. The world clock pauses while the user is away unless the user explicitly enables simulation.
 
 ## 2. The protagonist — The Margrave's Heir
 
 **ID:** `character_admin_heir`  
-**House:** Valemont of Aurelia (provisional).  
+**House:** Valemont of Aurelia.  
 **Role:** Son and designated heir of a powerful Margrave.  
+**Home:** Greywatch March, within Aurelia.  
 **Status:** User-controlled protagonist; exact identity details intentionally open.
 
-### Background
-Raised within a frontier noble household, the heir has access to tutors, household officers, archives, riding grounds, military instruction, court introductions, and the practical responsibilities of a border territory. This access creates opportunity, but also expectations. The frontier is not only a source of prestige: it contains farms, villages, trade roads, local leaders, soldiers, and people affected by every decision.
+Raised within a frontier noble household, the heir has access to tutors, household officers, archives, riding grounds, military instruction, court introductions, and the practical responsibilities of a border territory. This access creates opportunity, but also expectations. The frontier contains farms, villages, trade roads, local leaders, soldiers, and people affected by every decision.
 
 ### Central conflicts
 - Personal ambition versus inherited duty.
 - Loyalty to family versus the needs of ordinary residents.
 - Court expectations versus frontier realities.
-- Diplomatic betrothal versus personal choice.
+- Political betrothal versus personal choice.
 - Potential talent versus the discipline required to demonstrate competence.
 
 ### Growth paths
 Magic, swordsmanship, command, diplomacy, scholarship, trade, exploration, administration, and relationships may develop through evidence and choices. No path is automatically mastered because of birth.
 
-**Still unknown:** personal name, age, appearance, temperament, affinity, combat style, private ambitions, and exact childhood events. Do not fill these without the creator's input.
+**Still unknown:** personal name, age, appearance, temperament, affinity, combat style, private ambitions, mother, siblings, and exact childhood events. Do not fill these without creator input.
 
-## 3. The Princess of Veyrhold
+See [the complete character dossier](./THE-MARGRAVES-HEIR-COMPLETE-DOSSIER.md) for the full profile and relationship architecture.
 
-**ID:** `character_veyrhold_princess`  
-**Role:** Princess of the Iron Dominion and the other party in the diplomatic betrothal.
+## 3. Princess Elira Solaryn of Aurelia
 
-### Proposed background
-She grew up inside a royal household where military readiness, public duty, and the history of the northern fortresses are part of daily life. She has been educated in statecraft and the obligations of the Iron Throne, but her own interests and preferred future are not predetermined by the alliance.
+**ID:** `character_aurelia_princess_elira`  
+**Working name:** Princess Elira Solaryn.  
+**House:** Solaryn, Aurelia's royal dynasty.  
+**Kingdom:** Aurelia — the same kingdom as House Valemont.  
+**Role:** Royal princess and the other party in the diplomatic betrothal.  
+**Relationship:** Formally betrothed to the Margrave's Heir; not married.
 
-### Personality foundation
-**Provisional direction:** observant, disciplined, politically aware, and capable of warmth outside formal settings. These are creative proposals, not immutable facts.
+### Political purpose
+The match creates an internal alliance between the Crown and a strategically important frontier house. It can strengthen trust, bring new scrutiny to Valemont administration, and create court opposition from nobles who believe the Crown is favouring the March. It does not grant the heir a claim to the throne or transfer sovereignty.
 
-### Goals and tensions
-- Define a meaningful role beyond being a royal symbol.
-- Understand whether the Aurelia alliance benefits Veyrhold's people.
-- Balance her own aspirations with royal expectations.
-- Decide what she thinks of the Margrave's Heir through actual interaction, not scripted affection.
+### Proposed character foundation
+**Provisional direction:** composed in public, perceptive, well-educated in court affairs, curious about life beyond the capital, and capable of respectful disagreement. These traits are creative proposals, not immutable facts.
 
-### Agency rules
-She may agree, disagree, negotiate, delay, or reconsider the betrothal. She has independent friends, mentors, rivals, duties, and personal development. No forced romance or marriage. Any romantic storyline requires both characters to be adults and explicit user opt-in.
+Her own ambitions, education, family position, skills, friends, mentors, rivals, and view of the betrothal must be developed independently. She may agree, disagree, negotiate, delay, or reconsider. She is not a reward or romantic accessory.
 
-**Still unknown:** exact name, age, parentage, succession status, appearance, magical or martial skill, and private ambitions.
+**Still unknown:** exact age, parentage, succession status, appearance, magical or martial skill, and private ambitions. The working name is provisional.
+
+### Relationship rules
+- Do not invent childhood friendship, secret love, jealousy, or past meetings.
+- Let trust develop through actual interactions and remembered events.
+- Do not force romance, marriage, intimacy, or relationship progression.
+- Romantic progression requires both characters to be established adults and explicit user opt-in. Never sexualize minors.
+- A political betrothal may remain political.
 
 ## 4. The Margrave of House Valemont
 
 **ID:** `character_valemont_margrave`  
-**Role:** Head of House Valemont and ruler of its chartered march.
+**Role:** Head of House Valemont and holder of the Greywatch March charter.
 
 ### Proposed background
-He inherited a frontier office where the quality of administration matters as much as military reputation. His duties include maintaining roads and fortifications, coordinating local defence, hearing petitions within his jurisdiction, protecting trade, and reporting to the Crown. His authority is substantial but constrained by the Crown Charter, available resources, and the rights of residents.
+He inherited a frontier office where administration matters as much as military reputation. His duties include maintaining roads and fortifications, coordinating local defence, hearing petitions within his jurisdiction, protecting trade, and reporting to the Crown. His authority is substantial but constrained by the Crown Charter, resources, and residents' rights.
 
-### Character foundation
-**Provisional direction:** strategic, demanding, protective of the march, and wary of court promises. He may be respected by soldiers while facing criticism from merchants, farmers, or reform-minded household members.
-
-### Central tensions
-- Preparing for threats without exhausting the treasury.
-- Maintaining loyalty to the Crown without surrendering legitimate local rights.
-- Training an heir without turning family life into constant examination.
-- Deciding how much independence the next generation should receive.
-
-**Still unknown:** personal name, age, spouse's identity, full family tree, military record, and private secrets.
+**Provisional direction:** strategic, demanding, protective of the March, and wary of court promises. His personal name, spouse, full family tree, military record, and private secrets remain undefined.
 
 ## 5. Proposed royal leadership roster
 
-The following are proposed roles and working names. They are not yet established canon and can be renamed.
+The following are proposed roles and working names, not established canon.
 
 ### Aurelia
-- **Queen-Regent Elowen Solaryn** — working concept for a reigning monarch or senior royal figure. Politically careful, focused on preserving the Crown Charter and balancing great houses. Exact title and succession situation require creator approval.
-- **Chancellor Maelor Caelthorne** — working concept for Crown Chancellor from House Caelthorne. A legal and diplomatic strategist who believes stable institutions are stronger than personal loyalty. His house affiliation is a proposal, not a fixed fact.
+- **Queen-Regent Elowen Solaryn** — working concept for a reigning monarch or senior royal figure. Exact title, family relationship to Princess Elira, and succession situation require creator approval.
+- **Chancellor Maelor Caelthorne** — working concept for a Crown Chancellor from House Caelthorne; a legal and diplomatic strategist.
+- **Princess Elira Solaryn** — retain canonical ID `character_aurelia_princess_elira`; her parentage and succession position remain open.
 
 ### Veyrhold
-- **King Edric Veyr** — working concept for the reigning monarch. Values preparedness and the legitimacy of the Iron Throne; faces pressure from fortress lords and the War Council.
-- **High Marshal Roderic Ashbourne** — working concept for the senior military commander. Respected for logistics and defensive planning, but wary of diplomatic arrangements that could weaken northern readiness.
-- **Princess of Veyrhold** — retain canonical ID `character_veyrhold_princess`; name and exact family position remain open.
+- **King Edric Veyr** — working concept for the reigning monarch.
+- **High Marshal Roderic Ashbourne** — working concept for the senior military commander.
+- Veyrhold's royal family remains politically important, but the protagonist's fiancée is not from this kingdom.
 
 ### Sylvaran
-- **Queen Aelthira Elarion** — working concept for a monarch whose authority depends on preserving old compacts and listening to grove stewards. She must balance tradition with the needs of younger communities.
+- **Queen Aelthira Elarion** — working concept for a monarch balancing old compacts and community needs.
 
 ### Thalassar
-- **Queen-Marshal Nerissa Nereth** — working concept for a monarch with experience in maritime diplomacy. The title is a draft and may be replaced with a locally appropriate royal style.
-- **Sea Councillor Tarian Neraval** — working concept for a prominent merchant representative. Skilled in finance and negotiation, but constrained by port charters and public scrutiny.
+- **Queen-Marshal Nerissa Nereth** — working concept for a monarch with maritime diplomatic experience.
+- **Sea Councillor Tarian Neraval** — working concept for a prominent merchant representative.
 
 ### Drazhkar
-- **King Vaelor Drazh** — working concept for a monarch confirmed by the Forge Assembly. His authority depends on competence, family legitimacy, and continued assembly support.
-- **Forge Speaker Brunna Vaelcrest** — working concept for a senior craft representative. Focused on safety, technical standards, and the independence of craft lineages.
+- **King Vaelor Drazh** — working concept for a monarch confirmed by the Forge Assembly.
+- **Forge Speaker Brunna Vaelcrest** — working concept for a senior craft representative.
 
 ## 6. Proposed institutional characters
 
-These roles should be filled only when their institutions enter the playable region:
-- **Grand Arcanum Headmaster:** custodian of academic standards, research safety, and magical archives.
-- **Royal Sword Academy Grandmaster:** instructor and evaluator who values demonstrated skill over pedigree.
-- **Knight Academy Commander:** responsible for training, discipline, command education, and military ethics.
-- **Adventurers' Compact Director:** coordinates guild charters, rank standards, dispute resolution, and expedition safety.
-- **Royal Archivist of the Veilfall:** researcher who compares conflicting historical sources and guards dangerous records.
-- **Protagonist's Mentor:** should have a defined specialty, limits, personal motives, and a relationship that can evolve.
-- **Trusted Companion:** should have an independent life, skills, boundaries, and goals beyond supporting the protagonist.
-- **Credible Rival:** should have legitimate strengths, reasons for competition, and the ability to become an ally without losing identity.
+Fill these roles only when their institutions enter the playable region:
+- Grand Arcanum Headmaster.
+- Royal Sword Academy Grandmaster.
+- Knight Academy Commander.
+- Adventurers' Compact Director.
+- Royal Archivist of the Veilfall.
+- Protagonist's Mentor, with specialty, limits, motives, and evolving relationship.
+- Trusted Companion, with independent life and goals.
+- Credible Rival, with legitimate strengths and reasons for competition.
+- Valemont household steward, marshal, castellan, archivist, and other officers as needed.
+- Princess Elira's lady-in-waiting, secretary, tutor, and personal guard as needed.
 
 ## 7. Relationship map foundations
 
-Initial relationships to record as political or institutional links, not assumed personal friendships:
-- House Solaryn ↔ House Valemont: sovereign and chartered frontier house; mutual obligations and possible disputes.
-- House Solaryn ↔ House Caelthorne: royal court and a house with legal/diplomatic influence.
+Initial relationships are political or institutional links, not assumed personal friendships:
+- House Solaryn ↔ House Valemont: Crown and chartered frontier house; the betrothal creates an additional family alliance.
+- Margrave's Heir ↔ Princess Elira Solaryn: same-kingdom Aurelia betrothal; emotional relationship remains undecided.
+- House Solaryn ↔ House Caelthorne: royal court and legal/diplomatic influence.
 - House Veyr ↔ House Ashbourne: crown and major military house.
 - House Veyr ↔ House Frostmere: crown and a house important to mining and defensive infrastructure.
 - House Elarion ↔ House Lethariel: royal dynasty and grove stewardship lineage.
-- House Nereth ↔ House Neraval: crown and influential commercial family; cooperation and tension over policy.
+- House Nereth ↔ House Neraval: crown and influential commercial family.
 - House Drazh ↔ House Vaelcrest: monarchy and craft-noble influence within the Forge Assembly.
-- The Margrave's Heir ↔ Princess of Veyrhold: diplomatic betrothal; emotional relationship remains undecided.
 
 ## 8. Character knowledge and secrets
 
