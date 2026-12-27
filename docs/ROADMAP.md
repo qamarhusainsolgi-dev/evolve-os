@@ -44,7 +44,9 @@ Work:
 - Select and edit life areas.
 - Dashboard empty states and useful summaries.
 - Navigation aligned with approved product scope.
-- Preserve current black/white mobile-first visual direction.
+- Apply the approved Modern Dashboard direction from [Design System](./DESIGN-SYSTEM.md): white/off-white base, black typography, restrained red accents, and selective glassmorphism.
+- Keep dashboard implementation lightweight, readable, responsive, and usable on low-end Android devices.
+- Validate the selected layout on narrow screens before expanding visual treatments.
 
 Exit criteria:
 - Setup works on a fresh install.
