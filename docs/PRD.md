@@ -1,20 +1,20 @@
-# EVOLVE — Product Requirements Document
+# OYL — Product Requirements Document
 
 **Version:** 1.0  
 **Status:** Core product decisions completed; detailed technical specifications remain phase-based  
-**Product:** EVOLVE  
+**Product:** OYL  
 **Category:** All-in-One Human Development System  
-**Tagline:** Your Life. Your Journey. Your Evolution.
+**Tagline:** Your Life. Your Journey. Your Progress.
 
 ---
 
 ## 1. Product vision
 
-EVOLVE is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
+OYL is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
 
 Users develop themselves at their own pace. Their actions build habits, habits support goals, progress earns rewards, and their fantasy world evolves alongside their real journey.
 
-EVOLVE combines:
+OYL combines:
 1. A Personal Life Operating System.
 2. A habit tracker and habit builder.
 3. A real-life RPG progression system.
@@ -23,11 +23,11 @@ EVOLVE combines:
 
 **Core principle:** Real-life progress drives character progression and fantasy-world evolution.
 
-EVOLVE is not simply a habit tracker, task manager, chatbot, or separate fantasy game. These systems should work together as one coherent personal development experience.
+OYL is not simply a habit tracker, task manager, chatbot, or separate fantasy game. These systems should work together as one coherent personal development experience.
 
 ## 2. Target audience
 
-EVOLVE is intended for everyone: students, working professionals, creators, entrepreneurs, beginners, and people pursuing personal growth.
+OYL is intended for everyone: students, working professionals, creators, entrepreneurs, beginners, and people pursuing personal growth.
 
 The experience must adapt to different ages, abilities, circumstances, resources, and available time. It should support both beginners and experienced users without assuming that everyone has the same lifestyle or ambitions.
 
@@ -43,14 +43,14 @@ The experience must adapt to different ages, abilities, circumstances, resources
 8. Features should contribute to a connected development system.
 9. Fantasy progression should reflect meaningful real-life progress.
 10. Users can customize their experience.
-11. EVOLVE must not pressure users into starting businesses, investing, making purchases, or taking other major life decisions as habit assignments.
+11. OYL must not pressure users into starting businesses, investing, making purchases, or taking other major life decisions as habit assignments.
 12. Missing a habit is a normal interruption, not a personal failure.
 
 ## 4. Onboarding and first-time experience
 
 The initial onboarding sequence:
 
-1. **Welcome screen:** Introduce EVOLVE and show a Get Started action.
+1. **Welcome screen:** Introduce OYL and show a Get Started action.
 2. **Choose life areas:** Users select the areas they want to develop.
 3. **Character creation:** Create a fantasy RPG identity, character name, and avatar.
 4. **Life assessment:** Understand the user's current situation, experience, strengths, and starting point.
@@ -149,7 +149,7 @@ Users can change a habit's tracking method when needed.
 
 ### 7.3 Habit difficulty and safety
 
-Users control habit difficulty and can ask EVOLVE for help adjusting it. Recommendations must be gradual, achievable, and sensitive to available time, resources, ability, and circumstances. EVOLVE must not assign impossible tasks or disrupt real-world responsibilities.
+Users control habit difficulty and can ask OYL for help adjusting it. Recommendations must be gradual, achievable, and sensitive to available time, resources, ability, and circumstances. OYL must not assign impossible tasks or disrupt real-world responsibilities.
 
 Habit-building recommendations should focus on manageable behaviors. They must not turn major decisions—such as starting a company, buying stocks, or making a major purchase—into routine habit assignments.
 
@@ -211,13 +211,13 @@ Goals use two connected structures:
 - Milestones.
 - Smaller tasks.
 
-Users control deadlines and priorities. EVOLVE tracks progress and can connect goals to relevant habits and quests. Any optional AI suggestions must remain suggestions and require user approval before changing user data.
+Users control deadlines and priorities. OYL tracks progress and can connect goals to relevant habits and quests. Any optional AI suggestions must remain suggestions and require user approval before changing user data.
 
 ## 9. Quest system
 
 **Selected approach: Hybrid.**
 
-EVOLVE recommends personalized quests while allowing users to create and manage their own quests.
+OYL recommends personalized quests while allowing users to create and manage their own quests.
 
 Potential quest types:
 - Daily quests.
@@ -268,7 +268,7 @@ Exact thresholds and rank names remain subject to balancing.
 ### 10.4 Journey completion and rebirth
 
 When a user completes all defined requirements of a journey:
-1. EVOLVE announces journey completion.
+1. OYL announces journey completion.
 2. The completed journey is preserved.
 3. Previous achievements, stats, titles, and history remain in the legacy record.
 4. A new personalized journey begins at Level 1.
@@ -343,7 +343,7 @@ Mood tracking is optional and user-controlled:
 - Optional mood history and patterns.
 - No forced emotional check-ins.
 - Any AI analysis requires explicit permission.
-- Users must be able to use EVOLVE normally without recording mood information.
+- Users must be able to use OYL normally without recording mood information.
 
 Mood and journal data should receive appropriate privacy protections.
 
@@ -351,7 +351,7 @@ Mood and journal data should receive appropriate privacy protections.
 
 **Selected approach: Full optional AI mentor, with user approval for important changes.**
 
-EVOLVE must remain useful when AI is disabled or unavailable.
+OYL must remain useful when AI is disabled or unavailable.
 
 When enabled, AI may:
 - Analyze development progress.
@@ -674,7 +674,7 @@ Not part of the initial product:
 
 ## 25. Final Product Definition
 
-EVOLVE is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
+OYL is a private, mobile-first human development system that connects real-life habits, goals, learning, quests, and measurable progress with RPG character progression and a personalized living fantasy universe.
 
 Users develop themselves at their own pace. Their actions build habits, habits support goals, progress earns rewards, and their fantasy world evolves alongside their real journey.
 
