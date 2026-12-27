@@ -16,7 +16,9 @@ Start with students and young adults who want more structure, consistency, learn
 3. **Visible growth:** transparent XP, attributes, achievements, and history.
 4. **Reflection:** optional journal and mood check-ins.
 5. **Guidance:** optional AI suggestions with clear consent and approval.
-6. **Adaptive development:** contextual knowledge, simulated practice, real-world application, feedback, and evidence-based skill growth.\n7. **Living story:** a unique fantasy world shaped by the user's goals, interests, actions, and character relationships.\n8. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
+6. **Adaptive development:** contextual knowledge, simulated practice, real-world application, feedback, and evidence-based skill growth.
+7. **Living story:** a unique fantasy world shaped by the user's goals, interests, actions, and character relationships.
+8. **Trust:** local-first storage, offline core, export/restore, and privacy controls.
 
 ## Non-negotiable principles
 - Real life comes before app engagement.
@@ -76,7 +78,8 @@ Do not optimize for screen time, notification opens, or perfect streaks.
 3. Simplify onboarding and dashboard around the core loop.
 4. Validate MVP with a small group of real users.
 5. Improve retention and usability using observed feedback.
-6. Add the living story in small slices: deterministic event mapping, persistent story state, pause/resume, then optional AI narrative and character interaction.\n7. Add contextual knowledge, simulations, real-world practice, and evidence-based competency assessment without turning OYL into a course platform.
+6. Add the living story in small slices: deterministic event mapping, persistent story state, pause/resume, then optional AI narrative and character interaction.
+7. Add contextual knowledge, simulations, real-world practice, and evidence-based competency assessment without turning OYL into a course platform.
 8. Add opt-in cloud and paid features only after trust and demand are demonstrated.
 
 ## Release rule
