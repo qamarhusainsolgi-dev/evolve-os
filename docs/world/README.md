@@ -46,3 +46,7 @@ The world should feel large and inhabited beyond the protagonist: each kingdom h
 
 ## Implementation note
 These documents define lore and product requirements only. They do not mean that kingdoms, characters, an economy, or an admin panel are already implemented in the application. See the persistent memory architecture before building any world-state feature.
+
+## Development commitment
+
+The Living World is a core OYL pillar, not a cosmetic side feature. The world bible must be translated into structured, versioned application data after the data-safety foundation is complete. Delivery order: world schemas and canon registry → one playable region and rules → economy/families/institutions → protagonist and character relationships → persistent story and hidden discoveries → private Admin Panel → optional AI narrative. Expand incrementally; preserve canon, event history, and backups. Do not claim any of these systems are implemented until verified in application code and tests.
