@@ -1,6 +1,6 @@
 # House Solaryn — Royal Family Tree & Succession
 
-**House ID:** house_sოლaryn  
+**House ID:** house_solar  
 **Kingdom:** Aurelia, the Crownlands  
 **Capital:** Solenne  
 **Status:** Royal genealogy framework. The betrothal to House Valemont is established; parentage, monarch, and succession order remain unresolved.
