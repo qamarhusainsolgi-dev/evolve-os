@@ -179,3 +179,21 @@ Before implementing any MVP feature:
 6. Update documentation to reflect what is actually implemented.
 
 A file existing in the repository is not proof that the feature is complete. Verify behavior before marking an acceptance criterion as done.
+
+## 8. Living World development commitment
+
+The Living World is a core OYL pillar and must receive explicit implementation phases; it is not being abandoned or reduced to a static story preview. The first MVP release remains focused on reliable real-life progress and safe local data. World development follows immediately after that foundation and proceeds in small, testable increments.
+
+### Required world development sequence
+1. **World data foundation:** versioned schemas, stable IDs, canon registry, locations, kingdoms, laws, factions, family trees, institutions, peoples, currencies, and world timeline.
+2. **World rules and economy:** deterministic magic constraints, legal jurisdiction, currency ledger, prices and trade rules; no arbitrary AI-created transactions.
+3. **Protagonist and character system:** user's Margrave-heir protagonist, Princess fiancé character, Margrave/family, supporting cast, profiles, knowledge boundaries, relationships and character timelines.
+4. **Institutions and progression:** Magic Academy, Sword Academy, Knight Academy, Adventurers' Guild, other guilds/orders, admissions, traditions, ranks and rules.
+5. **Persistent story engine:** arcs, chapters, events, secrets, discoveries, hidden worlds, cause/effect validation and story clock.
+6. **Admin Panel:** private owner access, searchable world records, canon editing workflow, timeline inspection, AI proposal review, audit log, backup/restore and simulation controls.
+7. **AI integration:** context retrieval from canonical records, proposal validation, continuity tests, and optional character conversations only after memory is reliable.
+
+### MVP boundary
+The first public/core MVP does not need a fully simulated continent or unrestricted AI world generation. It must, however, preserve the architecture and data-safety foundations needed for the Living World. Deliver a usable world slice before expanding breadth: one playable region, a small number of institutions and characters, and a consistent story loop are preferable to dozens of shallow unfinished systems.
+
+See [Aetheria World Bible](./world/README.md), [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md), and [Admin Panel Specification](./world/ADMIN-PANEL-SPEC.md).
