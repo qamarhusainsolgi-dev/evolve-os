@@ -281,7 +281,7 @@ Journey completion means fulfilling defined requirements, not achieving perfecti
 
 The fantasy story is unique to each user. It is not a fixed plot with a few personalized names. Its setting, character identity, relationships, conflicts, opportunities, and chapters evolve from the user's selected goals, interests, preferences, and verified real-life actions.
 
-The full rules are documented in [Living World Simulation](./LIVING-WORLD-SIMULATION.md).
+The full rules are documented in [Living World Simulation](./LIVING-WORLD-SIMULATION.md). Persistent world memory and achievement history are mandatory foundations, specified in [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md).
 
 ### 11.1 Personal world and identity
 - Each user receives a distinct story configuration and persistent world state.
@@ -584,6 +584,10 @@ Preserve the existing project architecture and working functionality. Do not reg
 | BackupMetadata | Backup history and state |
 
 These are logical entities, not finalized database schemas. Their fields, relationships, indexes, validation rules, and migrations must be designed against the existing codebase.
+
+## 19A. Persistent memory requirement
+
+OYL must maintain a durable, structured record of real-life achievements and the evolving fantasy world so AI can continue consistently across sessions, restarts, long breaks, and provider changes. The event ledger, world state, character profiles, relationships, important conversations, user corrections, and rebuildable AI context summaries must be stored separately with stable IDs and schema versions. AI summaries and chat transcripts are never the source of truth. See [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md) for required entities, event provenance, retrieval, validation, backup, and acceptance tests. This is mandatory before releasing AI-generated story chapters or persistent character conversations.
 
 ## 20. Development Roadmap
 
