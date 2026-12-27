@@ -2,7 +2,7 @@
 
 **Update:** 01  
 **Title:** Data Safety and MVP Reliability  
-**Status:** Audit findings confirmed; implementation requires local build/test verification  
+**Status:** Data-safety implementation remains the next engineering priority; expanded product vision is documented but not implemented  
 **Parent documents:** [PRD](./PRD.md) · [MVP](./MVP.md) · [Roadmap](./ROADMAP.md) · [Product Strategy](./PRODUCT-STRATEGY.md)  
 **Audit:** [Repository Audit](./AUDIT-2026-12-27.md)
 
@@ -46,12 +46,15 @@ Fix the highest-risk reliability problems in the existing OYL application before
 - No existing user data is deleted or silently replaced.
 - Mobile layout remains usable on narrow screens.
 
-## Out of scope
+## Out of scope for Update 01
 
 - No AI API integration.
 - No cloud sync or account system.
 - No subscriptions or payment processing.
-- No generated fantasy story system.
+- No living-world simulation implementation.
+- No adaptive knowledge or competency engine implementation.
+
+The future product direction is specified in [Living World Simulation](./LIVING-WORLD-SIMULATION.md). Keep this reliability update focused; do not start these larger systems until the data foundation is safe.
 - No broad UI redesign.
 - No deletion of existing modules.
 - No database key rename or destructive schema migration.
