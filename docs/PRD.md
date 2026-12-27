@@ -566,7 +566,16 @@ Preserve the existing project architecture and working functionality. Do not reg
 | QuestLog | Quest completion records |
 | Achievement | Unlocked achievements |
 | Story | Fantasy universe and lore |
-| StoryChapter | Saved chapters and narrative snapshots |\n| StoryEvent | Verified real-life event mapped to a fictional event |\n| StoryCharacter | Persistent fictional character profile |\n| CharacterRelationship | Relationship state and interaction history |\n| StoryArc | Structured narrative arc and unresolved threads |\n| StoryState | Story clock, pause state, current location, and continuity |\n| SkillEvidence | User-approved evidence from practice and application |\n| SimulationAttempt | Scenario prompt, user attempt, and feedback |\n| CompetencyAssessment | Evidence-based, revisable skill assessment |\n| KnowledgeInteraction | Contextual explanation and user feedback |
+| StoryChapter | Saved chapters and narrative snapshots |
+| StoryEvent | Verified real-life event mapped to a fictional event |
+| StoryCharacter | Persistent fictional character profile |
+| CharacterRelationship | Relationship state and interaction history |
+| StoryArc | Structured narrative arc and unresolved threads |
+| StoryState | Story clock, pause state, current location, and continuity |
+| SkillEvidence | User-approved evidence from practice and application |
+| SimulationAttempt | Scenario prompt, user attempt, and feedback |
+| CompetencyAssessment | Evidence-based, revisable skill assessment |
+| KnowledgeInteraction | Contextual explanation and user feedback |
 | JournalEntry | Optional journal records |
 | MoodEntry | Optional mood records |
 | LearningPath | Learning objectives |
@@ -685,7 +694,9 @@ The core product direction is established, but the following need detailed desig
 - Attribute calculation and balancing.
 - Journey completion requirements.
 - Quest generation and recommendation rules.
-- Fantasy world canon, personalized world generation, structured story memory, and character-interaction rules.\n- Story clock, pause/resume, fictional deadlines, and character-aging rules.\n- Goal-to-knowledge mapping, simulation design, and competency evidence standards.
+- Fantasy world canon, personalized world generation, structured story memory, and character-interaction rules.
+- Story clock, pause/resume, fictional deadlines, and character-aging rules.
+- Goal-to-knowledge mapping, simulation design, and competency evidence standards.
 - AI provider, usage limits, and subscription costs.
 - Cloud backup provider and conflict resolution.
 - Subscription prices, tiers, and payment providers.
