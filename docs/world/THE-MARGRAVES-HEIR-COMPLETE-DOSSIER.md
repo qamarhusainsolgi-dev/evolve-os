@@ -26,7 +26,9 @@
 | Player role | Main user-controlled protagonist |
 | System role | Owner-controlled Admin Steward permissions remain separate from in-world identity |
 
-**Still intentionally undefined:** the protagonist's personal name, age, exact appearance, voice, personality, magical affinity, combat style, childhood events, siblings, mother, and private ambitions. The creator may define these later. AI must not infer them from the user's real biography.
+**Current creator-proposed profile (not yet promoted to immutable canon):** Name: Cayn Valemont. Present story age: 16. Appearance direction: dark hair, striking eyes, aristocratic appearance. Exact eye colour, hairstyle, height, build, facial details, voice, personality, magical affinity, combat style, childhood events, siblings, mother, and private ambitions remain undefined. These proposals describe the fictional character and must not be inferred from the user's real biography.
+
+**Reincarnation memory rule — established by creator:** Cayn retains the full memories of his previous life. He remembers his former life and experiences, but this does not automatically grant knowledge of Aetheria's magic, laws, history, or culture. His previous-life name, biography, age, death circumstances, and the exact contents of those memories remain undefined.
 
 ## 2. House Valemont and immediate family
 
@@ -259,3 +261,30 @@ Arcs are optional and branching. They are not a mandatory linear plot.
 - Keep in-world noble authority separate from private Admin Steward permissions.
 - Preserve history across sessions and AI-provider changes.
 - Retcons require a creator-approved canon revision event.
+
+
+## 13. Protagonist profile update — Cayn Valemont
+
+**Status:** Creator-proposed details; preserve as the current working profile until explicitly approved as final canon.
+
+| Field | Current working value |
+|---|---|
+| Personal name | Cayn Valemont |
+| Present story age | 16 |
+| Appearance direction | Dark hair, striking eyes, aristocratic appearance |
+| Reincarnation memories | Full previous-life memories retained |
+| Character ID | `character_admin_heir` |
+
+### Appearance boundaries
+The approved visual direction is dark hair, striking eyes, and an aristocratic appearance. Exact eye colour, hair length/style, height, build, facial structure, skin tone, voice, clothing preferences, and distinguishing marks are still open. Do not silently invent these as established facts.
+
+### Full-memory reincarnation
+Cayn remembers his previous life. His memories are a source of perspective, not omniscience. He must still learn Aetheria's languages, laws, magical principles, history, institutions, and social customs. Previous-life knowledge must not be treated as automatically accurate or directly applicable to this world's conditions.
+
+### Continuity
+- Keep the character ID `character_admin_heir`.
+- Use Cayn Valemont as the current proposed personal name; do not revert to an unnamed protagonist in summaries.
+- Keep age 16 as the current proposed age at story opening.
+- Preserve the dark-hair / striking-eyes / aristocratic visual direction.
+- Distinguish creator-proposed profile details from fully established world facts.
+- Do not add an exact eye colour, height, build, personality, affinity, or combat specialty without a further creator decision.
