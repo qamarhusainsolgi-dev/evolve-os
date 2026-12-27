@@ -45,7 +45,13 @@ First-run setup should be short and skippable where possible. Do not block explo
 - Selected life-area overview.
 - Recent activity or earned rewards.
 - Clear empty states for new users.
+- Present a balanced overview with a clear next action, progress summary, and a small number of relevant shortcuts.
+- Follow the approved Modern Dashboard visual direction: light background, black typography, restrained red accents, and selective glassmorphism.
+- Keep dashboard information readable on solid surfaces; glass effects must not reduce contrast or make text difficult to scan.
+- Use responsive mobile-first layout and lightweight effects suitable for low-end Android devices.
 - No separate daily calendar or time-blocking planner.
+
+Visual tokens and component rules: [Design System](./DESIGN-SYSTEM.md).
 
 ### 3.3 Habits — MVP core
 - Create, edit, pause/archive, and delete a habit.
