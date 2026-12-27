@@ -21,6 +21,7 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 - [Detailed kingdom profiles and foundations](./KINGDOM-PROFILES-AND-FOUNDATIONS.md)
 - [Family histories and genealogy foundations](./FAMILY-HISTORY-AND-GENEALOGIES.md)
 - [Important characters and background roster](./IMPORTANT-CHARACTERS-ROSTER.md)
+- [The Margrave's Heir — complete character dossier](./THE-MARGRAVES-HEIR-COMPLETE-DOSSIER.md)
 - [Kingdoms, government, law and diplomacy](./KINGDOMS-AND-LAWS.md)
 - [Currency, trade, merchant houses and economy](./ECONOMY-AND-CURRENCY.md)
 - [Academies, guilds, training and traditions](./ACADEMIES-AND-GUILDS.md)
@@ -30,11 +31,9 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 - [Admin panel requirements](./ADMIN-PANEL-SPEC.md)
 
 ## Future plans and roadmap
-
 - [Aetheria future worldbuilding and development plans](./FUTURE-PLANS.md)
 
 ## First playable region — Greywatch March
-
 The first regional prototype is Greywatch March, a frontier territory under House Valemont in Aurelia. These documents define its settlements, route graph, daily life, factions, laws, economy, ecology, exploration sites, and quest framework. Local details are provisional until explicitly approved. They are specifications, not implemented application features.
 
 - [Greywatch March — regional overview](./PLAYABLE-REGION-GREYWATCH-MARCH.md)
@@ -68,5 +67,4 @@ The world should feel large and inhabited beyond the protagonist: each kingdom h
 These documents define lore and product requirements only. They do not mean that kingdoms, characters, an economy, or an admin panel are already implemented in the application. See the persistent memory architecture before building any world-state feature.
 
 ## Development commitment
-
 The Living World is a core OYL pillar, not a cosmetic side feature. The world bible must be translated into structured, versioned application data after the data-safety foundation is complete. Delivery order: world schemas and canon registry → one playable region and rules → economy/families/institutions → protagonist and character relationships → persistent story and hidden discoveries → private Admin Panel → optional AI narrative. Expand incrementally; preserve canon, event history, and backups. Do not claim any of these systems are implemented until verified in application code and tests.
