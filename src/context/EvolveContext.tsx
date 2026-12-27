@@ -1045,7 +1045,7 @@ export const EvolveProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const importSnapshotJson = useCallback(async (jsonText: string) => {
     const parsed = JSON.parse(jsonText) as Partial<EvolveDatabaseSnapshot>;
     if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.attributes)) {
-      throw new Error('Invalid EVOLVE backup file format.');
+      throw new Error('Invalid OYL backup file format.');
     }
     const empty = createEmptySnapshot();
     const merged: EvolveDatabaseSnapshot = {
