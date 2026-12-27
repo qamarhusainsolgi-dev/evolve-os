@@ -62,6 +62,22 @@ npm run lint
 - [Living World Simulation](./docs/LIVING-WORLD-SIMULATION.md)
 - [Persistent Memory Architecture](./docs/PERSISTENT-MEMORY-ARCHITECTURE.md)
 
+
+### Living World Bible
+
+The fantasy civilization is documented separately from the app's implementation:
+- [World Bible Index](./docs/world/README.md)
+- [World Foundations & Ancient History](./docs/world/WORLD-FOUNDATIONS-AND-ANCIENT-HISTORY.md)
+- [Kingdoms & Laws](./docs/world/KINGDOMS-AND-LAWS.md)
+- [Economy & Currency](./docs/world/ECONOMY-AND-CURRENCY.md)
+- [Academies & Guilds](./docs/world/ACADEMIES-AND-GUILDS.md)
+- [Families & Houses](./docs/world/FAMILIES-AND-HOUSES.md)
+- [Races & Society](./docs/world/RACES-AND-SOCIETY.md)
+- [Important Characters & Admin Steward](./docs/world/CHARACTERS-AND-ADMIN-STEWARD.md)
+- [Admin Panel Specification](./docs/world/ADMIN-PANEL-SPEC.md)
+
+These are initial worldbuilding specifications, not implemented application features. Canon and character continuity must be persisted using the [Persistent Memory Architecture](./docs/PERSISTENT-MEMORY-ARCHITECTURE.md).
+
 ## MVP focus
 
 The first release should prove one dependable loop:
