@@ -29,6 +29,15 @@ OYL's world is a coherent, persistent high-fantasy setting. The world bible defi
 - [Important characters and Admin Steward](./CHARACTERS-AND-ADMIN-STEWARD.md)
 - [Admin panel requirements](./ADMIN-PANEL-SPEC.md)
 
+## First playable region — Greywatch March
+
+The first regional prototype is Greywatch March, a frontier territory under House Valemont in Aurelia. These documents define its settlements, route graph, daily life, factions, laws, economy, ecology, exploration sites, and quest framework. Local details are provisional until explicitly approved. They are specifications, not implemented application features.
+
+- [Greywatch March — regional overview](./PLAYABLE-REGION-GREYWATCH-MARCH.md)
+- [Settlements, routes and daily life](./GREYWATCH-SETTLEMENTS-ROUTES-AND-DAILY-LIFE.md)
+- [Factions, law and local economy](./GREYWATCH-FACTIONS-LAWS-AND-LOCAL-ECONOMY.md)
+- [Creatures, exploration and quests](./GREYWATCH-CREATURES-EXPLORATION-AND-QUESTS.md)
+
 ## Initial world premise
 The setting is **Aetheria**, a continent shaped by ancient magical fractures known as the Veilfall. Several sovereign kingdoms share a fragile balance of power. Magic, martial skill, trade, scholarship, bloodline traditions, guild influence, and old treaties all shape society.
 
