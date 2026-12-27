@@ -54,7 +54,7 @@ Fix the highest-risk reliability problems in the existing OYL application before
 - No living-world simulation implementation.
 - No adaptive knowledge or competency engine implementation.
 
-The future product direction is specified in [Living World Simulation](./LIVING-WORLD-SIMULATION.md). Keep this reliability update focused; do not start these larger systems until the data foundation is safe.
+The future product direction is specified in [Living World Simulation](./LIVING-WORLD-SIMULATION.md), with mandatory continuity requirements in [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md). Keep Update 01 focused; do not introduce the new memory stores or story schema until the existing data foundation is safe. When memory implementation begins, use explicit schema versioning, migrations, atomic writes, and full backup/restore coverage.
 - No broad UI redesign.
 - No deletion of existing modules.
 - No database key rename or destructive schema migration.
