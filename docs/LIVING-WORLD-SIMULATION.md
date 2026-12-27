@@ -281,3 +281,10 @@ Keep deterministic product logic separate from generated prose.
 10. Expand life paths and narrative complexity only after reliability is proven.
 
 Do not build the entire simulation in one release. Deliver one complete, testable slice at a time.
+
+
+## 16. Persistent World Memory & Life History (mandatory)
+
+OYL must preserve the user's meaningful real-life achievement history and the fantasy world's complete evolving continuity in structured, versioned records. AI chat context is temporary and must never be the source of truth. The canonical memory architecture, event provenance, context retrieval, validation pipeline, storage model, backup requirements, and continuity tests are defined in [Persistent Memory Architecture](./PERSISTENT-MEMORY-ARCHITECTURE.md).
+
+**Core rule: AI may generate the story, but OYL owns and preserves its history.** Important events and state changes must be saved before later AI responses can rely on them. Character identities, relationships, shared experiences, user corrections, world canon, chapters, and unresolved threads must survive app restarts and long breaks. AI summaries are rebuildable caches, not replacements for source records.
